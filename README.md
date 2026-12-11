@@ -1,22 +1,49 @@
 # Project_Template_ComputerScience2
 
-# 📊 Data Insights Dashboard Project
+#📊📚 Student Performance Monitor
 
-This repository serves as a STARTER TEMPLATE for the Yearlong Programming Project.
+## Overview of the project
+The Academic Performance Monitor is a program that helps students keep track of their grades in different subjects and quarters. It allows users to add, view, edit, delete, and search grade records. It can also calculate the General Weighted Average (GWA), show the highest and lowest grades, and provide the academic analytics and summary. 
+The main goal of this project is to make tracking grades easier and more organized.
 
-## 📂 Repository Structure
-- `/data` → Contains sample JSON datasets you can choose from.
-- `/docs` → Place your project proposal and related documentation here.
-- `README.md` → Basic introduction to your project.
+## Key features
+• Add Grade Records – Add a student’s name, subject, grade, and quarter.
+• View Records – See all saved grade records.
+• Search and Filter – Find records by student name, subject, or quarter.
+• Edit Records – Update information if there are incorrect entries.
+• Delete Records – Remove records that are no longer needed.
+• Academic Summary – Calculate the GWA and show the highest and lowest grades.
+• JSON Storage – Save records in a JSON file so the data will still be available when the program is closed.
 
-## Instructions:
-1. Choose a dataset from the `/data` folder (e.g., students.json, sales.json, movies.json, etc.).
-2. Write your Project Proposal using the provided template (`/docs/proposal_template.md`).
-3. Update this `README.md` to describe your project idea.
-4. Commit and push your changes to GitHub.
+## Stored data
+The program will collect and store:
+• Student Name
+• Subject
+• Grade
+• Quarter
 
-##  Getting Started
-- Fork or clone this repository.
-- Open the datasets in the `/data` folder to explore the contents.
-- Follow the proposal template to draft your plan.
+## Technology used
+• Python
+• JSON
+
+## Main menu
+The program will have the following options:
+1. Add Grade Record
+2. View All Records
+3. Search and Filter Records
+4. Edit Record
+5. Delete Record
+6. Academic Analytics Summary
+7. Exit 
+
+## 🧑‍💻Group members
+ Yoona Gene R. Memije — Project Planning & Feature Development
+ Stephen Anthony S. Raquepo — Data Design
+ Josiah Wesley S. Egusquiza — Wireframe Creation & Repository Setup
+ Annabella Deiene P. Avelino — Proposal Documentation
+
+ ## Repository contents (Milestone 1)
+- `/data` → Contains sample JSON datasets
+- `/docs` — Project Proposal First Draft and Application Wireframe
+- `grades.json` — Sample persistent dataset structure for student grade records
 
