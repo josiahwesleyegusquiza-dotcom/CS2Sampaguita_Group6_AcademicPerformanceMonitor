@@ -1,6 +1,6 @@
 # Project_Template_ComputerScience2
 
-#📊📚 Student Performance Monitor
+## 📊📚 Student Performance Monitor
 
 ## Overview of the project
 The Academic Performance Monitor is a program that helps students keep track of their grades in different subjects and quarters. It allows users to add, view, edit, delete, and search grade records. It can also calculate the General Weighted Average (GWA), show the highest and lowest grades, and provide the academic analytics and summary. 
