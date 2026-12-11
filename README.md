@@ -7,13 +7,13 @@ The Academic Performance Monitor is a program that helps students keep track of 
 The main goal of this project is to make tracking grades easier and more organized.
 
 ## Key features
-Add Grade Records – Add a student’s name, subject, grade, and quarter.
-View Records – See all saved grade records.
-Search and Filter – Find records by student name, subject, or quarter.
-Edit Records – Update information if there are incorrect entries.
-Delete Records – Remove records that are no longer needed.
-Academic Summary – Calculate the GWA and show the highest and lowest grades.
-JSON Storage – Save records in a JSON file so the data will still be available when the program is closed.
+1. Add Grade Records – Add a student’s name, subject, grade, and quarter.
+2. View Records – See all saved grade records.
+3. Search and Filter – Find records by student name, subject, or quarter.
+4. Edit Records – Update information if there are incorrect entries.
+5. Delete Records – Remove records that are no longer needed.
+6. Academic Summary – Calculate the GWA and show the highest and lowest grades.
+7. JSON Storage – Save records in a JSON file so the data will still be available when the program is closed.
 
 ## Stored data
 The program will collect and store:
@@ -37,10 +37,10 @@ The program will have the following options:
 7. Exit 
 
 ## 🧑‍💻Group members
-Yoona Gene R. Memije — Project Planning & Feature Development
-Stephen Anthony S. Raquepo — Data Design
-Josiah Wesley S. Egusquiza — Wireframe Creation & Repository Setup
-Annabella Deiene P. Avelino — Proposal Documentation
+- Yoona Gene R. Memije — Project Planning & Feature Development
+- Stephen Anthony S. Raquepo — Data Design
+- Josiah Wesley S. Egusquiza — Wireframe Creation & Repository Setup
+- Annabella Deiene P. Avelino — Proposal Documentation
 
  ## Repository contents (Milestone 1)
 - `/data` → Contains sample JSON datasets
