@@ -1,0 +1,62 @@
+[
+  {
+    "Student Name": "Juan Dela Cruz",
+    "Subject": "Mathematics",
+    "Grade": 98,
+    "Quarter": "Q1"
+  },
+  {
+    "Student Name": "Juan Dela Cruz",
+    "Subject": "Computer Science",
+    "Grade": 95,
+    "Quarter": "Q1"
+  },
+  {
+    "Student Name": "Juan Dela Cruz",
+    "Subject": "English",
+    "Grade": 90,
+    "Quarter": "Q1"
+  },
+  {
+    "Student Name": "Juan Dela Cruz",
+    "Subject": "Biology",
+    "Grade": 87,
+    "Quarter": "Q1"
+  },
+  {
+    "Student Name": "Juan Dela Cruz",
+    "Subject": "Mathematics",
+    "Grade": 96,
+    "Quarter": "Q2"
+  },
+  {
+    "Student Name": "Juan Dela Cruz",
+    "Subject": "Computer Science",
+    "Grade": 94,
+    "Quarter": "Q2"
+  },
+  {
+    "Student Name": "Maria Santos",
+    "Subject": "Computer Science",
+    "Grade": 93,
+    "Quarter": "Q1"
+  },
+  {
+    "Student Name": "Maria Santos",
+    "Subject": "Biology",
+    "Grade": 89,
+    "Quarter": "Q1"
+  },
+  {
+    "Student Name": "Maria Santos",
+    "Subject": "Mathematics",
+    "Grade": 91,
+    "Quarter": "Q1"
+  },
+  {
+    "Student Name": "Maria Santos",
+    "Subject": "English",
+    "Grade": 94,
+    "Quarter": "Q1"
+  }
+]
